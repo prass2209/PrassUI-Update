@@ -1,7 +1,9 @@
 {
   "version": "1.8.0",
-  "notes": ["fitur yg ditambah:
-    - view bisa req lagu dgn mengetik (!prsplay judul)
-    - jika buka inventory suara musik jadi mendam/dibawah air"],
+    "notes": [
+    "-Viewers bisa request lagu dgn mengetik ( !prsplay judul )",
+    "-Ketika buka inven, chest, menu suara musik berubah jadi memendam",
+    "-Sekarang mod mendapatkan notif update jika ada update baru"
+  ],
   "url": "https://whatsapp.com/channel/0029VbCBS93IiRomw5NKIt2p"
 }
